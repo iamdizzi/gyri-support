@@ -56,3 +56,30 @@ p { margin: 0 0 .85rem; }
 ul { margin: 0; padding-inline-start: 1.4rem; }
 li + li { margin-block-start: .65rem; }
 .policy-details { color: var(--muted); margin-bottom: 1.5rem; }
+h3 { margin: 1.5rem 0 .4rem; font-size: 1.1rem; line-height: 1.3; }
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -3rem;
+  padding: .5rem .75rem;
+  background: var(--bg);
+  color: var(--link);
+  border: 2px solid var(--link);
+}
+.skip-link:focus { top: 1rem; }
+
+.table-wrap { overflow-x: auto; margin: 1rem 0 1.25rem; }
+table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+caption { text-align: start; font-weight: 700; padding-block-end: .5rem; }
+th, td { text-align: start; vertical-align: top; padding: .45rem .6rem; border-bottom: 1px solid var(--line); }
+thead th { border-bottom-width: 2px; }
+tbody th { font-weight: 600; }
+
+kbd {
+  font: .9em / 1 ui-monospace, SFMono-Regular, Menlo, monospace;
+  padding: .1em .35em;
+  border: 1px solid var(--line);
+  border-radius: .3em;
+  white-space: nowrap;
+}
